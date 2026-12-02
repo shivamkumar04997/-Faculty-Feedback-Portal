@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Feedback Portal</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+    <header>
+        <h2>CampusVoice</h2>
+        <nav>
+            <a href="#feedback">Feedback</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Faculty Feedback Portal</h1>
+        <p>Your feedback helps us make learning better.</p>
+    </section>
+
+    <section class="container" id="feedback">
+        <h2>Share Your Feedback</h2>
+        <p class="subtitle">Please fill in the details below.</p>
+
+        <form id="feedbackForm">
+
+            <label>Student Name</label>
+            <input type="text" id="student" placeholder="Enter your name" required>
+
+            <label>Registration Number</label>
+            <input type="text" id="regno" placeholder="Enter registration number" required>
+
+            <label>Select Course</label>
+            <select id="course" required>
+                <option value="">Choose Course</option>
+                <option>Python Programming</option>
+                <option>Engineering Mathematics</option>
+                <option>Web Development</option>
+                <option>Computer Networks</option>
+            </select>
+
+            <label>Select Faculty</label>
+            <select id="faculty" required>
+                <option value="">Choose Faculty</option>
+                <option>Dr. Sharma</option>
+                <option>Prof. Verma</option>
+                <option>Mr. Singh</option>
+                <option>Ms. Gupta</option>
+            </select>
+
+            <label>Teaching Quality</label>
+            <div class="stars" data-rating="teaching">
+                <span>★</span><span>★</span><span>★</span>
+                <span>★</span><span>★</span>
+            </div>
+
+            <label>Communication Skills</label>
+            <div class="stars" data-rating="communication">
+                <span>★</span><span>★</span><span>★</span>
+                <span>★</span><span>★</span>
+            </div>
+
+            <label>Class Interaction</label>
+            <div class="stars" data-rating="interaction">
+                <span>★</span><span>★</span><span>★</span>
+                <span>★</span><span>★</span>
+            </div>
+
+            <label>Your Suggestions</label>
+            <textarea id="suggestion" placeholder="Write your feedback here..."></textarea>
+
+            <label class="anonymous">
+                <input type="checkbox" id="anonymous" checked>
+                Submit anonymously
+            </label>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="container dashboard" id="about">
+        <h2>Feedback Dashboard</h2>
+        <div class="stats">
+            <div class="stat-box">
+                <h3 id="total">0</h3>
+                <p>Total Responses</p>
+            </div>
+            <div class="stat-box">
+                <h3 id="average">0.0</h3>
+                <p>Average Rating</p>
+            </div>
+        </div>
+
+        <h3>Recent Feedback</h3>
+        <div id="results">No feedback submitted yet.</div>
+    </section>
+
+    <footer>
+        <p>© 2026 CampusVoice | Faculty Feedback Portal</p>
+    </footer>
+
+    <script src="project.js"></script>
+</body>
+</html>
